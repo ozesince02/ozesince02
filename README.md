@@ -1,18 +1,20 @@
 ### Hi, I'm Pulkit
 
-I build backend systems that run in production, including a budgeting platform UNICEF uses for immunization planning. 2.5 years in, based in India, open to relocation.
+Backend engineer, 2.5 years in. I build systems that run in production, including a budgeting platform UNICEF uses for immunization planning. Based in India, open to relocation.
 
-[LinkedIn](https://www.linkedin.com/in/hashtechpulkit/) · [Email](mailto:hashtechpulkit@gmail.com) · [LeetCode](https://leetcode.com/u/ozesince02/) · [onemorefold.com](https://onemorefold.com)
+<a href="https://www.linkedin.com/in/hashtechpulkit/"><img alt="LinkedIn" src="assets/icons/linkedin.svg" height="22"></a> <a href="mailto:hashtechpulkit@gmail.com"><img alt="Email" src="assets/icons/email.svg" height="22"></a> <a href="https://leetcode.com/u/ozesince02/"><img alt="LeetCode" src="assets/icons/leetcode.svg" height="22"></a> <a href="https://onemorefold.com"><img alt="onemorefold.com is live" src="assets/icons/onemorefold.svg" height="22"></a>
 
-**At Avalon Information Systems** I joined as a fresher, and within two years I owned two products end to end:
+#### Work
+
+**Software Engineer at Avalon Information Systems** (Jul 2024 to now). I joined as a fresher, and within two years I owned two products end to end:
 
 - **Two multi-tenant products, one live in 4+ countries**, on Django, FastAPI, Next.js and Kubernetes. They include a plan-cloning system that copies 15+ related tables in one atomic transaction.
 - **Single sign-on from scratch**: OpenID Connect with signed requests, cookie sessions behind a Backend-for-Frontend, and token rotation.
 - **3 shared libraries** (ticketing, email, in-app help) now used by other projects across the company.
 
----
+#### Projects
 
-### [One More Fold](https://github.com/ozesince02/onemorefold) · a habit tracker I built and run
+**[One More Fold](https://github.com/ozesince02/onemorefold)** · a habit tracker I built and run
 
 <a href="https://onemorefold.com">
   <picture>
@@ -23,7 +25,7 @@ I build backend systems that run in production, including a budgeting platform U
 
 Live at [onemorefold.com](https://onemorefold.com) with about 10 active users. Every tick is a fold toward a paper crane. It has accounts and sync, reminders even when the app is closed, and buddies and gangs. Row-level security on every table, and CI on every pull request. *JavaScript · Supabase · Cloudflare Workers · Three.js*
 
-### [Prism](https://github.com/ozesince02/LLM-Gateway) · an LLM gateway
+**[Prism](https://github.com/ozesince02/LLM-Gateway)** · an LLM gateway
 
 ```mermaid
 flowchart TD
@@ -42,10 +44,17 @@ One endpoint in front of several model providers. It checks every request, sends
 
 **Also:** a Kafka-style [log storage engine](https://github.com/ozesince02/log-storage-engine) in Java (in progress), and [agentscape](https://github.com/ozesince02/agentscape), a 3D camp where my Claude Code agents work.
 
----
+#### How I work
 
-**How I work:** I build with AI pair programming. It writes more of the code, so I spend my time on architecture, infrastructure, security and the product, and I own every line that ships.
+I build with AI pair programming. It writes more of the code, so I spend my time on architecture, infrastructure, security and the product, and I own every line that ships.
 
-**Stack:** Python · Django · FastAPI · Celery · PostgreSQL · Redis · Next.js · TypeScript · Kubernetes · Docker · Oracle Cloud · Cloudflare
+#### Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icons/stack-dark.svg">
+  <img alt="Python, Django, FastAPI, PostgreSQL, Redis, Next.js, TypeScript, Kubernetes, Docker, Cloudflare" src="assets/icons/stack-light.svg" height="40">
+</picture>
+
+Also Celery and Oracle Cloud (OKE).
 
 **Learning now:** AWS, Kubernetes networking and Rust.
